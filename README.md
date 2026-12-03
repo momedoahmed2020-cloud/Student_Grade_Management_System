@@ -138,7 +138,7 @@ The tests cover:
 The project repository contains the following files:
 
 ```text
-Student-Grade-Management-System/
+Student_Grade_Management_System/
 │
 ├── student.py
 ├── test_student.py
@@ -159,13 +159,13 @@ The `students.txt` file is created when student records are saved.
 Open the terminal and execute:
 
 ```bash
-git clone https://github.com/momedoahmed2020-cloud/Student-Grade-Management-System.git
+git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
 ```
 
 **Step 2: Navigate to the project directory**
 
 ```bash
-cd Student-Grade-Management-System
+cd Student_Grade_Management_System
 ```
 
 **Step 3: Check Python installation**
@@ -261,13 +261,13 @@ git --version
 **Step 3: Clone the GitHub Repository**
 
 ```bash
-git clone https://github.com/momedoahmed2020-cloud/Student-Grade-Management-System.git
+git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
 ```
 
 **Step 4: Navigate to the Project Directory**
 
 ```bash
-cd Student-Grade-Management-System
+cd Student_Grade_Management_System
 ```
 
 **Step 5: Run the Application**
