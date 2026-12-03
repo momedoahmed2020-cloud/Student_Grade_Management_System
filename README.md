@@ -239,11 +239,11 @@ The tests verify the main student operations, grade validation, average calculat
 
 The completed local test run passed all five tests.
 
-## 11. Raspberry Pi Deployment Instructions
+## 11. Linux Terminal Testing and Deployment Preparation
 
-The Raspberry Pi is the target platform for deploying the Student Grade Management System.
+The Student Grade Management System was tested using a Linux terminal environment through LabEx.
 
-The following steps describe the deployment procedure.
+The following steps describe how to prepare the Linux environment, access the project and verify the application's operation.
 
 **Step 1: Prepare the Raspberry Pi**
 
@@ -298,9 +298,9 @@ The application must be tested on the physical Raspberry Pi to verify its operat
 
 ## 12. Screenshots
 
-Screenshots can be added to demonstrate the application in operation.
+Screenshots are included to demonstrate the application and its testing process.
 
-Suggested screenshots include:
+The screenshots include:
 
 - Main application menu.
 - Adding a student.
@@ -309,9 +309,9 @@ Suggested screenshots include:
 - Calculating student averages.
 - Sorting student records.
 - Successful unit test execution.
-- Raspberry Pi deployment and application execution.
+- Linux terminal execution and application testing using LabEx.
 
-Screenshots should be stored in a project folder named `screenshots/` and linked here when available.
+Screenshots are stored in a project folder named `screenshots/` and linked below when available.
 
 ## 13. Contributors
 
