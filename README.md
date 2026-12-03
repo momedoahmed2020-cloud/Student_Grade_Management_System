@@ -34,7 +34,7 @@ The application uses Object-Oriented Programming (OOP), inheritance, encapsulati
 ## 4. Technologies Used
 
 | Technology | Purpose |
-|:---|:---|
+|---|---|
 | Python 3 | Main programming language |
 | Git | Version control |
 | GitHub | Remote repository and project backup |
@@ -55,7 +55,7 @@ The base class contains the following attributes:
 - `student_id` – Student identification.
 - `__grades` – Private list containing student grades.
 
-**Main methods:**
+Main methods:
 
 - `add_grades()` – Adds grades to a student.
 - `get_grades()` – Retrieves student grades.
@@ -68,17 +68,17 @@ The system uses inheritance to support different student categories.
 
 **UndergraduateStudent**
 
-Inherits from Student and includes an additional attribute:
+Inherits from `Student` and includes an additional attribute:
 
 - `major` – Student's academic major.
 
 **GraduateStudent**
 
-Inherits from Student and includes an additional attribute:
+Inherits from `Student` and includes an additional attribute:
 
 - `program_title` – Graduate programme title.
 
-Both subclasses inherit common student information and behaviour from the Student class.
+Both subclasses inherit common student information and behaviour from the `Student` class.
 
 ### 5.3 File Handling
 
@@ -101,7 +101,7 @@ The application includes functions for managing student records:
 - `display_students()` – Displays registered students.
 - `search_student()` – Searches and displays a student record.
 - `calculate_student_average()` – Calculates an individual student's average.
-- `grades_sort(students)` – Sorts students according to their average grades.
+- `Grades_sort(students)` – Sorts students according to their average grades.
 - `sort_students()` – Displays the sorted student records.
 
 ### 5.5 Main Program and Menu
@@ -123,22 +123,22 @@ The application also saves student records when the user exits.
 
 ### 5.6 Testing
 
-The `test_student.py` file contains five unit tests using Python's unittest framework.
+The `test_student.py` file contains five unit tests using Python's `unittest` framework.
 
 The tests cover:
 
-1. Average calculation with valid grades.
-2. Rejection of invalid grades.
-3. Average calculation when a student has no grades.
-4. Saving and reading student records.
-5. Handling a missing file.
+- Average calculation with valid grades.
+- Rejection of invalid grades.
+- Average calculation when a student has no grades.
+- Saving and reading student records.
+- Handling a missing file.
 
 ## 6. Project Structure
 
 The project repository contains the following files:
 
 ```text
-Student_Grade_Management_System/
+Student-Grade-Management-System/
 │
 ├── student.py
 ├── test_student.py
@@ -154,21 +154,21 @@ The `students.txt` file is created when student records are saved.
 
 ## 7. Installation Instructions
 
-### Step 1: Clone the repository
+**Step 1: Clone the repository**
 
 Open the terminal and execute:
 
 ```bash
-git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
+git clone https://github.com/momedoahmed2020-cloud/Student-Grade-Management-System.git
 ```
 
-### Step 2: Navigate to the project directory
+**Step 2: Navigate to the project directory**
 
 ```bash
-cd Student_Grade_Management_System
+cd Student-Grade-Management-System
 ```
 
-### Step 3: Check Python installation
+**Step 3: Check Python installation**
 
 ```bash
 python --version
@@ -202,7 +202,8 @@ The main menu will appear and allow the user to select the required operation.
 1. Select option 2.
 2. Enter the student's ID.
 3. Enter the required grades.
-4. The system validates the grades before accepting them.
+
+The system validates the grades before accepting them.
 
 ### Displaying Student Records
 
@@ -226,7 +227,7 @@ Select option 7 to save student information and grades.
 
 ## 10. Testing
 
-The project uses Python's built-in unittest framework.
+The project uses Python's built-in `unittest` framework.
 
 To execute the tests, run:
 
@@ -244,44 +245,44 @@ The Raspberry Pi is the target platform for deploying the Student Grade Manageme
 
 The following steps describe the deployment procedure.
 
-### Step 1: Prepare the Raspberry Pi
+**Step 1: Prepare the Raspberry Pi**
 
 - Install Raspberry Pi OS.
 - Connect the Raspberry Pi to a network.
 - Open the terminal.
 
-### Step 2: Check the Installed Tools
+**Step 2: Check the Installed Tools**
 
 ```bash
 python3 --version
 git --version
 ```
 
-### Step 3: Clone the GitHub Repository
+**Step 3: Clone the GitHub Repository**
 
 ```bash
-git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
+git clone https://github.com/momedoahmed2020-cloud/Student-Grade-Management-System.git
 ```
 
-### Step 4: Navigate to the Project Directory
+**Step 4: Navigate to the Project Directory**
 
 ```bash
-cd Student_Grade_Management_System
+cd Student-Grade-Management-System
 ```
 
-### Step 5: Run the Application
+**Step 5: Run the Application**
 
 ```bash
 python3 student.py
 ```
 
-### Step 6: Execute the Unit Tests
+**Step 6: Execute the Unit Tests**
 
 ```bash
 python3 -m unittest -v test_student
 ```
 
-### Step 7: Verify System Operation
+**Step 7: Verify System Operation**
 
 Verify that the application can:
 
@@ -314,7 +315,7 @@ Screenshots should be stored in a project folder named `screenshots/` and linked
 
 ## 13. Contributors
 
-- **Mohamed Ahmed** – Developer.
+**Mohamed Ahmed** – Developer.
 
 ## 14. License
 
