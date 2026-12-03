@@ -34,7 +34,7 @@ The application uses Object-Oriented Programming (OOP), inheritance, encapsulati
 ## 4. Technologies Used
 
 | Technology | Purpose |
-|---|---|
+|:---|:---|
 | Python 3 | Main programming language |
 | Git | Version control |
 | GitHub | Remote repository and project backup |
@@ -55,7 +55,7 @@ The base class contains the following attributes:
 - `student_id` – Student identification.
 - `__grades` – Private list containing student grades.
 
-Main methods:
+**Main methods:**
 
 - `add_grades()` – Adds grades to a student.
 - `get_grades()` – Retrieves student grades.
@@ -135,6 +135,8 @@ The tests cover:
 
 ## 6. Project Structure
 
+The project repository contains the following files:
+
 ```text
 Student_Grade_Management_System/
 │
@@ -153,6 +155,8 @@ The `students.txt` file is created when student records are saved.
 ## 7. Installation Instructions
 
 ### Step 1: Clone the repository
+
+Open the terminal and execute:
 
 ```bash
 git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
@@ -186,37 +190,37 @@ The main menu will appear and allow the user to select the required operation.
 
 ## 9. Usage Examples
 
-### Adding a student
+### Adding a Student
 
 1. Select option 1.
 2. Enter the student's name and ID.
 3. Select the student category.
 4. Enter the major or programme title if required.
 
-### Entering grades
+### Entering Grades
 
 1. Select option 2.
 2. Enter the student's ID.
 3. Enter the required grades.
 4. The system validates the grades before accepting them.
 
-### Displaying student records
+### Displaying Student Records
 
 Select option 3 to display all registered students.
 
-### Searching for a student
+### Searching for a Student
 
 Select option 4 and enter the student's ID.
 
-### Calculating the average
+### Calculating the Average
 
 Select option 5 and enter the student's ID.
 
-### Sorting students
+### Sorting Students
 
 Select option 6 to display students sorted by average grades in ascending order.
 
-### Saving records
+### Saving Records
 
 Select option 7 to save student information and grades.
 
@@ -246,38 +250,38 @@ The following steps describe the deployment procedure.
 - Connect the Raspberry Pi to a network.
 - Open the terminal.
 
-### Step 2: Check the installed tools
+### Step 2: Check the Installed Tools
 
 ```bash
 python3 --version
 git --version
 ```
 
-### Step 3: Clone the GitHub repository
+### Step 3: Clone the GitHub Repository
 
 ```bash
 git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
 ```
 
-### Step 4: Navigate to the project directory
+### Step 4: Navigate to the Project Directory
 
 ```bash
 cd Student_Grade_Management_System
 ```
 
-### Step 5: Run the application
+### Step 5: Run the Application
 
 ```bash
 python3 student.py
 ```
 
-### Step 6: Execute the unit tests
+### Step 6: Execute the Unit Tests
 
 ```bash
 python3 -m unittest -v test_student
 ```
 
-### Step 7: Verify system operation
+### Step 7: Verify System Operation
 
 Verify that the application can:
 
@@ -310,7 +314,7 @@ Screenshots should be stored in a project folder named `screenshots/` and linked
 
 ## 13. Contributors
 
-- Mohamed Ahmed – Developer.
+- **Mohamed Ahmed** – Developer.
 
 ## 14. License
 
