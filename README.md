@@ -105,7 +105,7 @@ The application includes several functions to manage student records:
 - `display_students()` – Displays all registered students.
 - `search_student()` – Searches for and displays a student's information.
 - `calculate_student_average()` – Calculates an individual student's average.
-- `grades_sort(students)` – Sorts students by their average grades.
+- `Grades_sort(students)` – Sorts students by their average grades.
 - `sort_students()` – Displays students in sorted order.
 
 ### 5.5 Main Program and Menu
