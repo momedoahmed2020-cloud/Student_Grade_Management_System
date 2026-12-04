@@ -323,30 +323,46 @@ This provides an opportunity to practise running the application and checking it
 The following screenshots demonstrate the main features and testing of the Student Grade Management System.
 
 12.1 Main Application Menu
+
 <img width="777" height="376" alt="main_menu png" src="https://github.com/user-attachments/assets/4fec843e-e04f-4d13-9159-c21a03928927" />
 
+
 12.2 Adding a Student
+
 <img width="427" height="448" alt="add_student png" src="https://github.com/user-attachments/assets/02b724c8-4a9c-4ed6-a0e6-8a251a250245" />
 
+
 12.3 Entering Student Grades
+
 <img width="467" height="733" alt="Add grades png" src="https://github.com/user-attachments/assets/f2fd2571-d885-4798-875f-c66c9ce7a82e" />
+
 <img width="422" height="732" alt="Add grades png (2)" src="https://github.com/user-attachments/assets/8375a6e3-1f98-44bd-9e9b-72c78715ae18" />
 
+
 12.4 Displaying Student Records
+
 <img width="421" height="696" alt="Display Students png" src="https://github.com/user-attachments/assets/b1efe14d-1143-433c-af05-bd9ae8fce4c5" />
 
+
 12.5 Calculating Student Averages
+
 <img width="426" height="336" alt="calculate_average png" src="https://github.com/user-attachments/assets/b75095ba-d7ea-4b0c-8723-8553c8c8aef3" />
 
+
 12.6 Sorting Students
+
 <img width="526" height="440" alt="sort_students png" src="https://github.com/user-attachments/assets/e4959ab5-cf9c-4a60-b457-9e29fc89db8f" />
 
+
 12.7 Successful Unit Tests
+
 <img width="1067" height="347" alt="unit_tests_passed png" src="https://github.com/user-attachments/assets/26e2e6f9-3f69-4ec3-8e17-6b86baea2a8d" />
 
-12.8 Linux Terminal Testing
-<img width="992" height="634" alt="labex_linux png" src="https://github.com/user-attachments/assets/f5b98e95-27ab-41eb-9cb5-cb38ad5540e9" />
 
+12.8 Linux Terminal Testing
+
+
+<img width="992" height="634" alt="labex_linux png" src="https://github.com/user-attachments/assets/f5b98e95-27ab-41eb-9cb5-cb38ad5540e9" />
 
 
 ## 13. Contributors
