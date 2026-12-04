@@ -2,113 +2,117 @@
 
 ## 1. Project Description
 
-The Student Grade Management System is a Python-based application developed to manage student information and academic grades.
+The Student Grade Management System is a Python application designed to help manage student information and grades.
 
-The system allows users to register students, enter grades, display and search student records, calculate average grades, sort students and save records for future use.
+Users can add students, enter their grades, view and search for student records, calculate averages, sort students and save their information for later use.
 
-The application uses Object-Oriented Programming (OOP), inheritance, encapsulation and file handling to organise and manage student records.
+The project uses Object-Oriented Programming (OOP), including inheritance and encapsulation, as well as file handling to organise student records.
 
 ## 2. Objectives
 
-- Develop an application to manage student information and academic grades.
-- Apply Object-Oriented Programming concepts in a practical project.
-- Use inheritance to support different student categories.
-- Validate student grades to ensure they are between 0 and 100.
-- Calculate and sort student average grades.
-- Implement file handling to save and retrieve student records.
-- Test the application to verify its functionality.
-- Deploy and verify the application on a Raspberry Pi.
+The main objectives of this project are to:
+
+- Create a program for managing student information and grades.
+- Apply OOP concepts such as classes, objects and inheritance.
+- Support different types of students.
+- Check that entered grades are between 0 and 100.
+- Calculate student averages and sort students by their results.
+- Save student records and read them from a file.
+- Test the program to make sure its main functions work correctly.
+- Run and test the application using a Linux terminal.
 
 ## 3. System Features
 
-- Register different student categories.
-- Add and validate student grades (0–100).
-- Display all student records.
-- Search for students using their student ID.
-- Calculate student average grades.
-- Sort students according to their average grades in ascending order.
-- Save student records to a file.
-- Retrieve previously saved student records.
+The application provides the following features:
+
+- Add undergraduate and graduate students.
+- Enter grades and check that they are within the accepted range (0–100).
+- Display all registered students.
+- Search for a student using their ID.
+- Calculate the average grade for each student.
+- Sort students by their average grades in ascending order.
+- Save student information to a file.
+- Load previously saved student records.
 - Handle invalid inputs and missing files.
 
 ## 4. Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| Python 3 | Main programming language |
-| Git | Version control |
-| GitHub | Remote repository and project backup |
-| Raspberry Pi | Target deployment platform |
-| unittest | Software testing |
+| Python 3 | Programming language used to develop the application |
+| Git | Tracking changes to the project |
+| GitHub | Storing and managing the project repository |
+| Linux Terminal (LabEx) | Running and testing the application in a Linux environment |
+| unittest | Testing the Python code |
 
 ## 5. Code Breakdown
 
 ### 5.1 Student Class
 
-The `student.py` file contains the student classes.
+The `student.py` file contains the main student classes.
 
-**Student Class**
+**Student**
 
-The base class contains the following attributes:
+This is the base class. It stores the following information:
 
-- `name` – Student's name.
-- `student_id` – Student identification.
-- `__grades` – Private list containing student grades.
+- `name` – The student's name.
+- `student_id` – The student's identification number.
+- `__grades` – A private list used to store the student's grades.
 
-Main methods:
+The class also contains these methods:
 
-- `add_grades()` – Adds grades to a student.
-- `get_grades()` – Retrieves student grades.
-- `calculate_average()` – Calculates the average grade.
-- `display_info()` – Displays student information.
+- `add_grades()` – Adds grades to the student.
+- `get_grades()` – Returns the student's grades.
+- `calculate_average()` – Calculates the student's average.
+- `display_info()` – Displays the student's information.
 
 ### 5.2 Student Subclasses
 
-The system uses inheritance to support different student categories.
+Two subclasses are used to represent different student categories.
 
 **UndergraduateStudent**
 
-Inherits from `Student` and includes an additional attribute:
+This class inherits from `Student` and has an additional attribute:
 
-- `major` – Student's academic major.
+- `major` – The student's academic major.
 
 **GraduateStudent**
 
-Inherits from `Student` and includes an additional attribute:
+This class also inherits from `Student` and has an additional attribute:
 
-- `program_title` – Graduate programme title.
+- `program_title` – The name of the graduate programme.
 
-Both subclasses inherit common student information and behaviour from the `Student` class.
+Both subclasses use the common attributes and methods from the base `Student` class.
 
 ### 5.3 File Handling
 
-The system uses JSON to store and retrieve student records.
+The application uses JSON to save and load student records.
 
-The main file-handling functions are:
+Two main functions are used:
 
-- `save_students(students, filename)` – Saves student information and grades.
-- `read_students(filename)` – Reads saved records and recreates the appropriate student objects.
+- `save_students(students, filename)` – Saves student information and grades to a file.
+- `read_students(filename)` – Reads the saved information and creates the appropriate student objects.
 
-The system handles missing files by returning an empty list.
+If the requested file does not exist, the program returns an empty list instead of stopping with an error.
 
 ### 5.4 Student Management Functions
 
-The application includes functions for managing student records:
+The application includes several functions to manage student records:
 
-- `find_student()` – Searches for a student using their ID.
-- `add_student()` – Registers a new student.
+- `find_student()` – Finds a student using their ID.
+- `add_student()` – Adds a new student.
 - `add_student_grades()` – Adds grades to an existing student.
-- `display_students()` – Displays registered students.
-- `search_student()` – Searches and displays a student record.
+- `display_students()` – Displays all registered students.
+- `search_student()` – Searches for and displays a student's information.
 - `calculate_student_average()` – Calculates an individual student's average.
-- `Grades_sort(students)` – Sorts students according to their average grades.
-- `sort_students()` – Displays the sorted student records.
+- `Grades_sort(students)` – Sorts students by their average grades.
+- `sort_students()` – Displays the students in sorted order.
 
 ### 5.5 Main Program and Menu
 
-The `main()` function controls the application and displays the interactive menu.
+The `main()` function runs the application and displays the menu.
 
-The menu contains eight options:
+The menu has eight options:
 
 1. Add a student.
 2. Add grades.
@@ -119,23 +123,23 @@ The menu contains eight options:
 7. Save student records.
 8. Exit.
 
-The application also saves student records when the user exits.
+Each option allows the user to perform a different operation. Student records are also saved when the user exits the application.
 
 ### 5.6 Testing
 
-The `test_student.py` file contains five unit tests using Python's `unittest` framework.
+The `test_student.py` file contains five unit tests written using Python's built-in `unittest` framework.
 
-The tests cover:
+The tests check:
 
-- Average calculation with valid grades.
+- Average calculation using valid grades.
 - Rejection of invalid grades.
 - Average calculation when a student has no grades.
 - Saving and reading student records.
-- Handling a missing file.
+- Behaviour when a file is missing.
 
 ## 6. Project Structure
 
-The project repository contains the following files:
+The repository contains the following files:
 
 ```text
 Student_Grade_Management_System/
@@ -156,19 +160,19 @@ The `students.txt` file is created when student records are saved.
 
 **Step 1: Clone the repository**
 
-Open the terminal and execute:
+Open a terminal and enter:
 
 ```bash
 git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
 ```
 
-**Step 2: Navigate to the project directory**
+**Step 2: Open the project directory**
 
 ```bash
 cd Student_Grade_Management_System
 ```
 
-**Step 3: Check Python installation**
+**Step 3: Check the Python version**
 
 ```bash
 python --version
@@ -176,17 +180,23 @@ python --version
 
 Python 3 is required to run the application.
 
-No additional third-party packages are required because the application uses Python standard-library modules.
+No extra packages need to be installed because the program uses Python's built-in modules.
 
 ## 8. How to Run the Program
 
-Open the terminal inside the project directory and execute:
+Open a terminal in the project directory and run:
 
 ```bash
 python student.py
 ```
 
-The main menu will appear and allow the user to select the required operation.
+The application menu will appear, and the user can enter a number to select an operation.
+
+For Linux environments, use:
+
+```bash
+python3 student.py
+```
 
 ## 9. Usage Examples
 
@@ -194,32 +204,32 @@ The main menu will appear and allow the user to select the required operation.
 
 1. Select option 1.
 2. Enter the student's name and ID.
-3. Select the student category.
-4. Enter the major or programme title if required.
+3. Choose the student category.
+4. Enter the major or programme title when requested.
 
 ### Entering Grades
 
 1. Select option 2.
 2. Enter the student's ID.
-3. Enter the required grades.
+3. Enter the grades.
 
-The system validates the grades before accepting them.
+The program checks the grades before accepting them.
 
-### Displaying Student Records
+### Displaying Students
 
-Select option 3 to display all registered students.
+Select option 3 to view all registered students.
 
 ### Searching for a Student
 
 Select option 4 and enter the student's ID.
 
-### Calculating the Average
+### Calculating an Average
 
-Select option 5 and enter the student's ID.
+Select option 5 and enter the student's ID to calculate their average.
 
 ### Sorting Students
 
-Select option 6 to display students sorted by average grades in ascending order.
+Select option 6 to display students sorted by their average grades in ascending order.
 
 ### Saving Records
 
@@ -227,44 +237,47 @@ Select option 7 to save student information and grades.
 
 ## 10. Testing
 
-The project uses Python's built-in `unittest` framework.
+The project uses Python's built-in `unittest` module.
 
-To execute the tests, run:
+To run the tests, enter:
 
 ```bash
 python -m unittest -v test_student
 ```
 
-The tests verify the main student operations, grade validation, average calculations and file handling.
+The tests cover grade validation, average calculations and file handling.
 
-The completed local test run passed all five tests.
+All five tests passed during the local test run.
 
 ## 11. Linux Terminal Testing and Deployment Preparation
 
-The Student Grade Management System was tested using a Linux terminal environment through LabEx.
+The application can be run and tested in a Linux terminal environment using LabEx.
 
-The following steps describe how to prepare the Linux environment, access the project and verify the application's operation.
+The following steps show how to access the project and run it.
 
-**Step 1: Prepare the Raspberry Pi**
+**Step 1: Open the Linux Environment**
 
-- Install Raspberry Pi OS.
-- Connect the Raspberry Pi to a network.
-- Open the terminal.
+- Open the LabEx Linux simulator.
+- Start the terminal.
 
 **Step 2: Check the Installed Tools**
+
+Check that Python 3 and Git are available:
 
 ```bash
 python3 --version
 git --version
 ```
 
-**Step 3: Clone the GitHub Repository**
+**Step 3: Get the Project Files**
+
+Clone the GitHub repository:
 
 ```bash
 git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
 ```
 
-**Step 4: Navigate to the Project Directory**
+**Step 4: Open the Project Directory**
 
 ```bash
 cd Student_Grade_Management_System
@@ -276,44 +289,53 @@ cd Student_Grade_Management_System
 python3 student.py
 ```
 
-**Step 6: Execute the Unit Tests**
+The application menu should appear in the terminal.
+
+**Step 6: Run the Unit Tests**
 
 ```bash
 python3 -m unittest -v test_student
 ```
 
-**Step 7: Verify System Operation**
+**Step 7: Check the Main Features**
 
-Verify that the application can:
+Check that the program can:
 
-- Register different student categories.
+- Add undergraduate and graduate students.
 - Enter and validate grades.
-- Display and search student records.
-- Calculate student averages.
-- Sort student records.
-- Save and retrieve student information.
-- Handle missing files correctly.
+- Display student records.
+- Search for students.
+- Calculate average grades.
+- Sort students by their averages.
+- Save and retrieve student records.
+- Handle missing files.
 
-The application must be tested on the physical Raspberry Pi to verify its operation under the target operating conditions.
+This provides a way to practise running the application and checking its functionality in a Linux environment.
 
 ## 12. Screenshots
 
-Screenshots are included to demonstrate the application and its testing process.
+Screenshots will be added to show the different parts of the application and its testing.
 
-The screenshots include:
+The screenshots will include:
 
-- Main application menu.
+- The main application menu.
 - Adding a student.
 - Entering student grades.
 - Displaying student records.
 - Calculating student averages.
-- Sorting student records.
+- Sorting students.
 - Successful unit test execution.
-- Linux terminal execution and application testing using LabEx.
+- Running the application and tests in the LabEx Linux terminal.
 
-Screenshots are stored in a project folder named `screenshots/` and linked below when available.
+The screenshots will be saved in a folder named `screenshots/` inside the project repository.
 
 ## 13. Contributors
+
+**Mohamed Ahmed** – Developer of the project.
+
+## 14. License
+
+No open-source licence has been added to this project.
 
 **Mohamed Ahmed** – Developer.
 
