@@ -25,7 +25,7 @@ The main objectives of this project are to:
 
 The application provides the following features:
 
-- Add undergraduate and graduate students.
+- Add regular, undergraduate and graduate students.
 - Enter grades and validate that they are within the accepted range (0–100).
 - Display all registered students.
 - Search for students using their IDs.
@@ -61,10 +61,11 @@ This is the base class. It stores the following information:
 
 The class also contains the following methods:
 
-- `add_grades()` – Adds grades to the student.
-- `get_grades()` – Returns the student's grades.
-- `calculate_average()` – Calculates the student's average.
-- `display_info()` – Displays the student's information.
+- add_grades() – Adds a grade to the student's record after checking that it is between 0 and 100.
+- get_grades() – Returns a copy of the student's grades.
+- calculate_average() – Calculates the student's average grade.
+- calculate_grade() – Returns the student's average grade by calling calculate_average().
+- display_info() – Displays the student's information, grades and average.
 
 ### 5.2 Student Subclasses
 
@@ -90,7 +91,7 @@ The application uses JSON to save and load student records.
 
 Two main functions are used:
 
-- `save_students(students, filename)` – Saves student information and grades to a file.
+- `read_students(filename=DATA_FILE)` – Saves student information and grades to a file.
 - `read_students(filename)` – Reads saved information and creates the appropriate student objects.
 
 If the requested file does not exist, the program returns an empty list instead of stopping with an error.
