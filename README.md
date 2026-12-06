@@ -384,7 +384,7 @@ The screenshots below show the program's menu, its main operations, saving stude
 
 ### 12.8 Successful Unit Tests
 
-<img width="1067" height="347" alt="unit_tests_passed png" src="https://github.com/user-attachments/assets/26e2e6f9-3f69-4ec3-8e17-6b86baea2a8d" />
+<img width="1067" height="347" alt="unit_tests_passed png" src="https://raw.githubusercontent.com/momedoahmed2020-cloud/Student_Grade_Management_System/refs/heads/main/screenshots/unit_tests_passed.png.png" />
 
 ### 12.9 Linux Terminal Testing
 
