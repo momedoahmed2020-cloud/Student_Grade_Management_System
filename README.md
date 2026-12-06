@@ -71,6 +71,8 @@ The class also contains the following methods:
 
 Two subclasses are used to represent different student categories.
 
+The Student class is the base class used for regular students, while UndergraduateStudent and GraduateStudent extend it with additional information.
+
 **UndergraduateStudent**
 
 This class inherits from `Student` and has an additional attribute:
@@ -106,7 +108,7 @@ The application includes several functions to manage student records:
 - `display_students()` – Displays all registered students.
 - `search_student()` – Searches for and displays a student's information.
 - `calculate_student_average()` – Calculates an individual student's average.
-- `grades_sort(students)` – Sorts students by their average grades in ascending order.
+- `Grades_sort(students)` – Sorts students by their average grades in ascending order.
 - `sort_students()` – Displays students in sorted order.
 
 ### 5.5 Main Program and Menu
@@ -162,8 +164,8 @@ Student_Grade_Management_System/
     ├── Display Students.png
     ├── labex_linux.png
     ├── main_menu.png
-    ├── save_students.png
-    ├── Save_Successful1.png
+    ├── save_students.png.png
+    ├── Save_Successful.png.png
     ├── sort_students.png
     └── unit_tests_passed.png
 ```
@@ -258,23 +260,19 @@ Select option 7 to save student information and grades.
 
 ## 10. Testing
 
-The project uses Python's built-in `unittest` module.
+The project uses Python's built-in unittest module.
 
 To run the tests, enter:
 
-```bash
 python -m unittest -v test_student
-```
 
 For Linux environments, use:
 
-```bash
 python3 -m unittest -v test_student
-```
 
 The tests cover grade validation, average calculations and file handling.
 
-All five tests passed during the local test run.
+The five unit tests completed successfully, with no failures or errors during the local test run.
 
 ## 11. Linux Terminal Testing and Deployment Preparation
 
