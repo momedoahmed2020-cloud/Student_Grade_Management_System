@@ -2,11 +2,11 @@
 
 ## 1. Project Description
 
-The Student Grade Management System is a Python application designed to manage student information and academic grades.
+I developed the Student Grade Management System in Python to keep student details and grades organised.
 
-The application allows users to add students, enter grades, display and search student records, calculate averages, sort students and save their information for future use.
+Users can add students, enter grades, view and search records, calculate averages, sort students and save records for later use.
 
-The project uses Object-Oriented Programming (OOP), including classes, objects, inheritance and encapsulation, as well as file handling to organise and manage student records.
+I used classes, objects, inheritance and encapsulation to organise the student data. The program also uses file handling to save and load records.
 
 ## 2. Objectives
 
@@ -23,7 +23,7 @@ The main objectives of this project are to:
 
 ## 3. System Features
 
-The application provides the following features:
+The system allows users to manage student records through the main menu. The available operations include:
 
 - Add regular, undergraduate and graduate students.
 - Enter grades and validate that they are within the accepted range (0–100).
@@ -61,11 +61,11 @@ This is the base class. It stores the following information:
 
 The class also contains the following methods:
 
-- add_grades() – Adds a grade to the student's record after checking that it is between 0 and 100.
-- get_grades() – Returns a copy of the student's grades.
-- calculate_average() – Calculates the student's average grade.
-- calculate_grade() – Returns the student's average grade by calling calculate_average().
-- display_info() – Displays the student's information, grades and average.
+- `add_grades()` – Adds a grade to the student's record after checking that it is between 0 and 100.
+- `get_grades()` – Returns a copy of the student's grades.
+- `calculate_average()` – Calculates the student's average grade.
+- `calculate_grade()` – Returns the student's average grade by calling `calculate_average()`.
+- `display_info()` – Displays the student's information, grades and average.
 
 ### 5.2 Student Subclasses
 
@@ -87,11 +87,11 @@ Both subclasses use the common attributes and methods from the base `Student` cl
 
 ### 5.3 File Handling
 
-The application uses JSON to save and load student records.
+The program uses JSON to store student records and load them again when needed.
 
 Two main functions are used:
 
-- `read_students(filename=DATA_FILE)` – Saves student information and grades to a file.
+- `save_students(students, filename=DATA_FILE)` – Saves student information and grades to a file.
 - `read_students(filename)` – Reads saved information and creates the appropriate student objects.
 
 If the requested file does not exist, the program returns an empty list instead of stopping with an error.
@@ -106,7 +106,7 @@ The application includes several functions to manage student records:
 - `display_students()` – Displays all registered students.
 - `search_student()` – Searches for and displays a student's information.
 - `calculate_student_average()` – Calculates an individual student's average.
-- `Grades_sort(students)` – Sorts students by their average grades.
+- `grades_sort(students)` – Sorts students by their average grades in ascending order.
 - `sort_students()` – Displays students in sorted order.
 
 ### 5.5 Main Program and Menu
@@ -140,7 +140,7 @@ The tests check:
 
 ## 6. Project Structure
 
-The project repository contains the following files:
+The repository contains the main application, its unit tests, supporting files and screenshots.
 
 ```text
 Student_Grade_Management_System/
@@ -152,8 +152,29 @@ Student_Grade_Management_System/
 ├── hello.py
 ├── Yosso.ipynb
 ├── .gitignore
-└── README.md
+├── README.md
+│
+└── screenshots/
+    ├── Add grades.png
+    ├── Add grades (2).png
+    ├── add_student.png
+    ├── calculate_average.png
+    ├── Display Students.png
+    ├── labex_linux.png
+    ├── main_menu.png
+    ├── save_students.png
+    ├── Save_Successful1.png
+    ├── sort_students.png
+    └── unit_tests_passed.png
 ```
+
+- `student.py` – The main application file. It contains the student classes, management functions and menu.
+- `test_student.py` – Contains the five unit tests for the application.
+- `hello.py` – A supporting Python file containing an earlier example of the Student class.
+- `Yosso.ipynb` – A Jupyter Notebook containing an earlier version of the Student class used for practice and development.
+- `students_demo.txt` – A sample data file included in the repository.
+- `requirements.txt` – Lists any external packages required by the project. The application currently uses Python's built-in modules, so no additional packages are needed.
+- `screenshots/` – Contains screenshots of the application features, saving records, unit test results and Linux terminal testing.
 
 The `students.txt` file can be created when student records are saved.
 
@@ -257,9 +278,9 @@ All five tests passed during the local test run.
 
 ## 11. Linux Terminal Testing and Deployment Preparation
 
-The application can be run and tested in a Linux terminal environment using the LabEx Linux simulator.
+The application can be run and tested in a Linux terminal environment using the LabEx Linux simulator. For this project, deployment preparation means getting the project files into the Linux environment, checking that Python 3 is available and running the application and its tests. I used the LabEx simulator for these checks; I did not deploy the program to a physical Raspberry Pi.
 
-The following steps explain how to access the project and test its functionality.
+The steps below show how to open the project in LabEx and check that it runs.
 
 ### Step 1: Open the Linux Environment
 
@@ -316,54 +337,54 @@ Check that the program can:
 - Save and retrieve student records.
 - Handle missing files.
 
-This provides an opportunity to practise running the application and checking its functionality in a Linux environment.
+After running the program, I checked its main operations in the LabEx Linux terminal.
 
 ## 12. Screenshots
 
-The following screenshots demonstrate the main features and testing of the Student Grade Management System.
+The screenshots below show the program's menu, its main operations, saving student records, the unit test results and testing in the LabEx Linux terminal.
 
-12.1 Main Application Menu
+### 12.1 Main Application Menu
 
 <img width="777" height="376" alt="main_menu png" src="https://github.com/user-attachments/assets/4fec843e-e04f-4d13-9159-c21a03928927" />
 
-
-12.2 Adding a Student
+### 12.2 Adding a Student
 
 <img width="427" height="448" alt="add_student png" src="https://github.com/user-attachments/assets/02b724c8-4a9c-4ed6-a0e6-8a251a250245" />
 
-
-12.3 Entering Student Grades
+### 12.3 Entering Student Grades
 
 <img width="467" height="733" alt="Add grades png" src="https://github.com/user-attachments/assets/f2fd2571-d885-4798-875f-c66c9ce7a82e" />
 
 <img width="422" height="732" alt="Add grades png (2)" src="https://github.com/user-attachments/assets/8375a6e3-1f98-44bd-9e9b-72c78715ae18" />
 
 
-12.4 Displaying Student Records
+### 12.4 Displaying Student Records
 
 <img width="421" height="696" alt="Display Students png" src="https://github.com/user-attachments/assets/b1efe14d-1143-433c-af05-bd9ae8fce4c5" />
 
-
-12.5 Calculating Student Averages
+### 12.5 Calculating Student Averages
 
 <img width="426" height="336" alt="calculate_average png" src="https://github.com/user-attachments/assets/b75095ba-d7ea-4b0c-8723-8553c8c8aef3" />
 
-
-12.6 Sorting Students
+### 12.6 Sorting Students
 
 <img width="526" height="440" alt="sort_students png" src="https://github.com/user-attachments/assets/e4959ab5-cf9c-4a60-b457-9e29fc89db8f" />
 
+### 12.7 Saving Student Records
 
-12.7 Successful Unit Tests
+<img width="700" alt="Saving student records" src="https://raw.githubusercontent.com/momedoahmed2020-cloud/Student_Grade_Management_System/refs/heads/main/screenshots/save_students.png.png" />
+
+
+<img width="700" alt="Student records saved successfully" src="https://raw.githubusercontent.com/momedoahmed2020-cloud/Student_Grade_Management_System/refs/heads/main/screenshots/Save_Successful.png.png" />
+
+
+### 12.8 Successful Unit Tests
 
 <img width="1067" height="347" alt="unit_tests_passed png" src="https://github.com/user-attachments/assets/26e2e6f9-3f69-4ec3-8e17-6b86baea2a8d" />
 
-
-12.8 Linux Terminal Testing
-
+### 12.9 Linux Terminal Testing
 
 <img width="992" height="634" alt="labex_linux png" src="https://github.com/user-attachments/assets/f5b98e95-27ab-41eb-9cb5-cb38ad5540e9" />
-
 
 ## 13. Contributors
 
@@ -372,3 +393,4 @@ The following screenshots demonstrate the main features and testing of the Stude
 ## 14. License
 
 No open-source licence has been specified for this project.
+
