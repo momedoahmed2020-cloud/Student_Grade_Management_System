@@ -130,15 +130,19 @@ Each option allows the user to perform a different operation. Student records ca
 
 ### 5.6 Testing
 
-The `test_student.py` file contains five unit tests written using Python's built-in `unittest` framework.
+The test_student.py file contains nine unit tests written using Python's built-in unittest framework.
 
-The tests check:
+The tests cover:
 
 - Average calculation using valid grades.
 - Rejection of invalid grades.
 - Average calculation when a student has no grades.
 - Saving and reading student records.
-- Behaviour when a file is missing.
+- Handling missing files.
+- Sorting students in ascending order using Grades_sort().
+- Handling students with equal averages.
+- Sorting an empty student list.
+- Sorting a list containing one student.
 
 ## 6. Project Structure
 
@@ -171,7 +175,7 @@ Student_Grade_Management_System/
 ```
 
 - `student.py` – The main application file. It contains the student classes, management functions and menu.
-- `test_student.py` – Contains the five unit tests for the application.
+- `test_student.py` – Contains the nine unit tests for the application.
 - `hello.py` – A supporting Python file containing an earlier example of the Student class.
 - `Yosso.ipynb` – A Jupyter Notebook containing an earlier version of the Student class used for practice and development.
 - `students_demo.txt` – A sample data file included in the repository.
@@ -263,16 +267,18 @@ Select option 7 to save student information and grades.
 The project uses Python's built-in unittest module.
 
 To run the tests, enter:
+- python -m unittest -v test_student
+- For Linux environments, use:
+- python3 -m unittest -v test_student
+- The test suite contains nine unit tests covering:
+- Grade validation.
+- Average calculations.
+- File handling and missing files.
+- Sorting students in ascending order.
+- Handling equal averages.
+- Handling empty and single-student lists.
 
-python -m unittest -v test_student
-
-For Linux environments, use:
-
-python3 -m unittest -v test_student
-
-The tests cover grade validation, average calculations and file handling.
-
-The five unit tests completed successfully, with no failures or errors during the local test run.
+All nine unit tests completed successfully, with no failures or errors during the local test run.
 
 ## 11. Linux Terminal Testing and Deployment Preparation
 
