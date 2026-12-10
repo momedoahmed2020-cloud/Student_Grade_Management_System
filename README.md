@@ -2,48 +2,49 @@
 
 ## 1. Project Description
 
-I developed the Student Grade Management System in Python to keep student details and grades organised.
+I developed this Student Grade Management System using Python. It helps users manage student information and keep track of their grades.
 
-Users can add students, enter grades, view and search records, calculate averages, sort students and save records for later use.
+The program allows users to add students, enter grades, display and search for student records, calculate averages, sort students and save their information in a file.
 
-I used classes, objects, inheritance and encapsulation to organise the student data. The program also uses file handling to save and load records.
+While working on this project, I used classes, objects and inheritance to organise the code. I also used file handling so that student records can be saved and loaded again.
 
 ## 2. Objectives
 
-The main objectives of this project are to:
+The main aims of my project are to:
 
-- Develop an application for managing student information and grades.
-- Apply OOP concepts such as classes, objects and inheritance.
-- Support different categories of students.
-- Validate grades to ensure they are between 0 and 100.
-- Calculate student averages and sort students by their results.
-- Save student records and retrieve them from a file.
-- Test the main functions of the application.
-- Run and test the application using a Linux terminal environment.
+- Create a program that stores student information and grades.
+- Allow users to add students and enter their grades.
+- Calculate each student's average.
+- Check that grades are within the accepted range of 0 to 100.
+- Sort students according to their average grades.
+- Save student records and load them when the program starts.
+- Use Python classes and functions to organise the program.
 
 ## 3. System Features
 
-The system allows users to manage student records through the main menu. The available operations include:
+The program includes the following features:
 
-- Add regular, undergraduate and graduate students.
-- Enter grades and validate that they are within the accepted range (0–100).
-- Display all registered students.
-- Search for students using their IDs.
-- Calculate the average grade for each student.
-- Sort students by their average grades in ascending order.
-- Save student information to a file.
-- Load previously saved student records.
-- Handle invalid inputs and missing files.
+- **Add Students:** Add a new student with their name, ID and other details.
+- **Enter Grades:** Add grades for students and check that they are between 0 and 100.
+- **Display Students:** Show the saved student information and grades.
+- **Search Students:** Find a student using their ID.
+- **Calculate Averages:** Calculate the average grade for each student.
+- **Sort Students:** Arrange students from the lowest average to the highest.
+- **Save Records:** Save student information in a file.
+- **Load Records:** Load previously saved student information when the program starts.
+- **Handle Errors:** Deal with invalid grades and situations where a file cannot be found.
 
 ## 4. Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python 3 | Programming language used to develop the application |
-| Git | Tracking changes to the project |
-| GitHub | Storing and managing the project repository |
-| Linux Terminal (LabEx) | Running and testing a Python program in a Linux environment. |
-| unittest | Testing the Python code |
+I used the following tools and technologies:
+
+- **Python:** The programming language used to develop the system.
+- **Visual Studio Code:** Used to write and run the Python code.
+- **GitHub:** Used to store the project and track changes.
+- **Git:** Used to commit and manage updates to the project.
+- **unittest:** Used to test the main functions of the program.
+- **JSON:** Used to store student records in a structured format.
+- **LabEx Linux Simulator:** Used to practise running Python code in a Linux terminal.
 
 ## 5. Code Breakdown
 
@@ -134,37 +135,18 @@ Each option allows the user to perform a different operation. Student records ca
 
 ## 6. Project Structure and File Descriptions
 
-The test_student.py file contains nine unit tests written using Python's built-in unittest framework.
+The project contains the following main files:
 
-The tests cover:
-
-- Average calculation using valid grades.
-- Rejection of invalid grades.
-- Average calculation when a student has no grades.
-- Saving and reading student records.
-- Handling missing files.
-- Sorting students in ascending order using grades_sort().
-- Handling students with equal averages.
-- Sorting an empty student list.
-- Sorting a list containing one student.
-
-The repository contains the main application, its unit tests, supporting files and screenshots.
-
-- `student.py` – The main application file. It contains the student classes, file-handling functions, student management functions and main menu.
-- `test_student.py` – Contains the nine unit tests for the application.
-- `requirements.txt` – Lists external packages required by the project. The application currently uses Python's built-in modules, so no additional packages are required.
-- `students_demo.txt` – A sample data file included in the repository.
-- `hello.py` – A supporting Python file containing an earlier example of the Student class.
-- `Yosso.ipynb` – A Jupyter Notebook containing an earlier version of the Student class used for practice and development.
-- `.gitignore` – Specifies files and folders that Git should ignore.
-- `README.md` – Contains the project documentation, installation instructions, usage examples, testing information and Linux testing instructions.
-- `screenshots/` – Contains screenshots of the application features, saving records, unit test results and Linux terminal testing.
-
-**Generated Data File:**
-
-The `students.txt` file is the default data file used by the application. It stores student records in JSON format and can be automatically created when student records are saved. It is not necessarily included in the repository because it is generated during program execution.
+- `student.py` – Contains the student classes and the main functions used by the system.
+- `test_student.py` – Contains the nine unit tests used to check different parts of the program.
+- `students_demo.txt` – Contains example student records.
+- `requirements.txt` – Lists the external packages needed for the project. No additional packages are currently required.
+- `.gitignore` – Lists files and folders that should not be uploaded to GitHub.
+- `README.md` – Explains the project, how to run it and how it was tested.
+- `screenshots/` – Contains screenshots showing the project and test results.
 
 ## 7. Installation and Setup Instructions
+
 
 ### Step 1: Clone the Repository
 
@@ -192,6 +174,8 @@ No additional packages need to be installed because the application uses Python'
 
 ## 8. Running the Application
 
+After downloading the project, these steps to start the program need to be followed.
+
 Open a terminal in the project directory and run:
 
 ```bash
@@ -207,6 +191,8 @@ python3 student.py
 The application menu will appear, allowing the user to enter a number to select an operation.
 
 ## 9. User Guide and Program Operations
+
+When the program starts, a menu appears with different options. Enter the number of the option you want to use and follow the instructions shown on the screen.
 
 ### Adding a Student
 
@@ -244,43 +230,23 @@ Select option 7 to save student information and grades.
 
 ## 10. Unit Testing and Test Results
 
-The project uses Python's built-in `unittest` framework to test the main functions of the Student Grade Management System.
+I used Python's `unittest` module to check that the main parts of my program work correctly.
 
-### Running the Unit Tests
+The test file is called `test_student.py` and contains nine tests.
 
-To run the tests, open a terminal in the project directory and enter:
+The tests check:
 
-**Windows:**
-```bash
-python -m unittest -v test_student
-```
-
-**Linux:**
-```bash
-python3 -m unittest -v test_student
-```
-
-### Test Coverage
-
-The test suite contains nine unit tests covering:
-
-- Average calculation using valid grades.
-- Rejection of invalid grades outside the range of 0–100.
-- Average calculation when a student has no grades.
+- Calculating a student's average.
+- Rejecting invalid grades.
+- Handling students with no grades.
 - Saving and reading student records.
-- Handling missing files.
-- Sorting students in ascending order by average grade.
-- Handling students with equal averages.
+- Handling a missing file.
+- Sorting students by average grade.
+- Keeping the correct order when averages are equal.
 - Sorting an empty student list.
-- Sorting a list containing one student.
+- Sorting a list containing only one student.
 
-### Test Results
-
-All nine unit tests completed successfully during the local test run, with no failures or errors.
-
-The LabEx exercise was a separate Linux execution demonstration and did not represent a complete deployment of the interactive Student Grade Management System.
-
-The main application can also be executed in a Linux environment using the instructions provided in Section 8.
+All nine tests passed during my local test run, with no failures or errors.
 
 ## 11. Linux Terminal Testing and Deployment Preparation
 
@@ -329,6 +295,8 @@ The program successfully displayed:
 This test demonstrated that a Python program displaying student information and calculating grades could be compiled and executed successfully in the LabEx Linux environment. 
 
 It provided practical experience with Python execution and basic testing in a Linux terminal.
+
+I also used the LabEx Linux simulator to practise creating and running a Python file through the Linux terminal.
 
 ## 12. Screenshots
 
