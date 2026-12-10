@@ -1,6 +1,6 @@
 
 import unittest
-from student import Student, UndergraduateStudent, save_students, read_students, Grades_sort
+from Student import Student, UndergraduateStudent, save_students, read_students, Grades_sort
 
 
 class TestStudent(unittest.TestCase):
