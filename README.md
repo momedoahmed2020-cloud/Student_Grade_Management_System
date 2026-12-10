@@ -139,7 +139,7 @@ Each option allows the user to perform a different operation. Student records ca
 
 The project contains the following main files:
 
-- `student.py` – Contains the student classes and the main functions used by the system.
+- `Student.py` – A Python file created and executed in the LabEx Linux simulator to demonstrate student information, grades and average calculations in a Linux terminal.
 - `test_student.py` – Contains the nine unit tests used to check different parts of the program.
 - `students_demo.txt` – Contains example student records.
 - `requirements.txt` – Lists the external packages needed for the project. No additional packages are currently required.
@@ -187,7 +187,7 @@ python student.py
 For Linux environments, use:
 
 ```bash
-python3 student.py
+python3 Student.py
 ```
 
 The application menu will appear, allowing the user to enter a number to select an operation.
