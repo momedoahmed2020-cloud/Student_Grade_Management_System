@@ -103,6 +103,8 @@ When the application starts, the `main()` function automatically calls `read_stu
 
 This allows users to continue working with existing student records without having to enter them again. If the file does not exist, the application starts with an empty student list.
 
+The application also handles file-related errors, including missing files, invalid JSON data and problems accessing the file. If the file cannot be read, the application returns an empty student list.
+
 ### 5.4 Student Management Functions
 
 The application includes several functions to manage student records:
@@ -113,7 +115,7 @@ The application includes several functions to manage student records:
 - `display_students()` – Displays all registered students.
 - `search_student()` – Searches for and displays a student's information.
 - `calculate_student_average()` – Calculates an individual student's average grade.
-- `Grades_sort(students)` – Sorts students by their average grades in ascending order.
+- `Grades_sort(students)` – Returns a new list of students sorted by their average grades in ascending order.
 - `sort_students()` – Displays students in sorted order.
 
 ### 5.5 Main Program and Menu
@@ -230,9 +232,7 @@ Select option 7 to save student information and grades.
 
 ## 10. Unit Testing and Test Results
 
-I used Python's `unittest` module to check that the main parts of my program work correctly.
-
-The test file is called `test_student.py` and contains nine tests.
+The test file is called `test_student.py` and contains nine unit tests.
 
 The tests check:
 
@@ -241,10 +241,22 @@ The tests check:
 - Handling students with no grades.
 - Saving and reading student records.
 - Handling a missing file.
-- Sorting students by average grade.
-- Keeping the correct order when averages are equal.
+- Sorting students by average grade in ascending order.
+- Keeping the original order when averages are equal.
 - Sorting an empty student list.
 - Sorting a list containing only one student.
+
+To run the tests, open a terminal in the project directory and enter:
+
+```bash
+python -m unittest discover -v
+```
+
+For Linux environments, use:
+
+```bash
+python3 -m unittest discover -v
+```
 
 All nine tests passed during my local test run, with no failures or errors.
 
