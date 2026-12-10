@@ -98,9 +98,9 @@ Two main functions are used:
 
 The program uses `students.txt` as its default data file through the `DATA_FILE` variable.
 
-If the requested file does not exist, the program returns an empty list instead of stopping with an error.
+When the application starts, the `main()` function automatically calls `read_students()` to load previously saved records from the default `students.txt` file. 
 
-This allows student records to be saved and retrieved between program executions.
+This allows users to continue working with existing student records without having to enter them again. If the file does not exist, the application starts with an empty student list.
 
 ### 5.4 Student Management Functions
 
@@ -112,7 +112,7 @@ The application includes several functions to manage student records:
 - `display_students()` – Displays all registered students.
 - `search_student()` – Searches for and displays a student's information.
 - `calculate_student_average()` – Calculates an individual student's average grade.
-- `grades_sort(students)` – Sorts students by their average grades in ascending order.
+- `Grades_sort(students)` – Sorts students by their average grades in ascending order.
 - `sort_students()` – Displays students in sorted order.
 
 ### 5.5 Main Program and Menu
@@ -278,7 +278,9 @@ The test suite contains nine unit tests covering:
 
 All nine unit tests completed successfully during the local test run, with no failures or errors.
 
-The test results are included in the `screenshots/` folder as evidence of successful testing.
+The LabEx exercise was a separate Linux execution demonstration and did not represent a complete deployment of the interactive Student Grade Management System.
+
+The main application can also be executed in a Linux environment using the instructions provided in Section 8.
 
 ## 11. Linux Terminal Testing and Deployment Preparation
 
@@ -324,7 +326,9 @@ The program successfully displayed:
 - Calculated average.
 - Final grade.
 
-This test demonstrated that a Python program displaying student information and calculating grades could be compiled and executed successfully in the LabEx Linux environment. It provided practical experience with Python execution and basic testing in a Linux terminal.
+This test demonstrated that a Python program displaying student information and calculating grades could be compiled and executed successfully in the LabEx Linux environment. 
+
+It provided practical experience with Python execution and basic testing in a Linux terminal.
 
 ## 12. Screenshots
 
