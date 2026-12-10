@@ -1,6 +1,6 @@
 
 import unittest
-from student import Student, UndergraduateStudent, save_students, read_students
+from student import Student, UndergraduateStudent, save_students, read_students, Grades_sort
 
 
 class TestStudent(unittest.TestCase):
@@ -51,6 +51,65 @@ class TestStudent(unittest.TestCase):
         students = read_students("missing_test_file.txt")
 
         self.assertEqual(students, [])
+
+    
+    # Test 6: Sort students in ascending order
+    def test_grades_sort_ascending(self):
+        student1 = Student("Mohamed", "MH001")
+        student1.add_grades(90)
+
+        student2 = Student("Ahmed", "AH001")
+        student2.add_grades(60)
+
+        student3 = Student("Ali", "AL001")
+        student3.add_grades(80)
+
+        students = [student1, student2, student3]
+
+        sorted_students = Grades_sort(students)
+
+        self.assertEqual(
+            [student.name for student in sorted_students],
+            ["Ahmed", "Ali", "Mohamed"]
+        )
+
+    # Test 7: Handle students with equal averages
+    def test_grades_sort_equal_averages(self):
+        student1 = Student("Mohamed", "MH001")
+        student1.add_grades(80)
+
+        student2 = Student("Ahmed", "AH001")
+        student2.add_grades(80)
+
+        students = [student1, student2]
+
+        sorted_students = Grades_sort(students)
+
+        self.assertEqual(
+            [student.name for student in sorted_students],
+            ["Mohamed", "Ahmed"]
+        )
+
+    # Test 8: Sort an empty student list
+    def test_grades_sort_empty_list(self):
+        students = []
+
+        sorted_students = Grades_sort(students)
+
+        self.assertEqual(sorted_students, [])
+
+    # Test 9: Sort a list containing one student
+    def test_grades_sort_one_student(self):
+        student = Student("Ali", "AL001")
+        student.add_grades(85)
+
+        students = [student]
+
+        sorted_students = Grades_sort(students)
+
+        self.assertEqual(len(sorted_students), 1)
+        self.assertEqual(sorted_students[0].name, "Ali")
+        self.assertEqual(sorted_students[0].calculate_average(), 85)
 
 
 if __name__ == "__main__":
