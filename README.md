@@ -176,7 +176,7 @@ No additional packages need to be installed because the application uses Python'
 
 ## 8. Running the Application
 
-After downloading the project, these steps to start the program need to be followed.
+After downloading the project, follow these steps to start the program.
 
 Open a terminal in the project directory and run:
 
@@ -308,7 +308,6 @@ This test demonstrated that a Python program displaying student information and 
 
 It provided practical experience with Python execution and basic testing in a Linux terminal.
 
-I also used the LabEx Linux simulator to practise creating and running a Python file through the Linux terminal.
 
 ## 12. Screenshots
 
