@@ -42,7 +42,7 @@ The system allows users to manage student records through the main menu. The ava
 | Python 3 | Programming language used to develop the application |
 | Git | Tracking changes to the project |
 | GitHub | Storing and managing the project repository |
-| Linux Terminal (LabEx) | It is used to test a Python program by matching the LabEx evidence. |
+| Linux Terminal (LabEx) | Running and testing a Python program in a Linux environment. |
 | unittest | Testing the Python code |
 
 ## 5. Code Breakdown
@@ -132,7 +132,7 @@ The menu has eight options:
 
 Each option allows the user to perform a different operation. Student records can be saved using the save option.
 
-## 6. Testing
+## 6. Project Structure and File Descriptions
 
 The test_student.py file contains nine unit tests written using Python's built-in unittest framework.
 
@@ -164,7 +164,7 @@ The repository contains the main application, its unit tests, supporting files a
 
 The `students.txt` file is the default data file used by the application. It stores student records in JSON format and can be automatically created when student records are saved. It is not necessarily included in the repository because it is generated during program execution.
 
-## 7. Installation Instructions
+## 7. Installation and Setup Instructions
 
 ### Step 1: Clone the Repository
 
@@ -190,7 +190,7 @@ Python 3 is required to run the application.
 
 No additional packages need to be installed because the application uses Python's built-in modules.
 
-## 8. How to Run the Program
+## 8. Running the Application
 
 Open a terminal in the project directory and run:
 
@@ -206,7 +206,7 @@ python3 student.py
 
 The application menu will appear, allowing the user to enter a number to select an operation.
 
-## 9. Usage Examples
+## 9. User Guide and Program Operations
 
 ### Adding a Student
 
@@ -242,7 +242,7 @@ Select option 6 to display students sorted by their average grades in ascending 
 
 Select option 7 to save student information and grades.
 
-## 10. Testing
+## 10. Unit Testing and Test Results
 
 The project uses Python's built-in `unittest` framework to test the main functions of the Student Grade Management System.
 
@@ -324,9 +324,7 @@ The program successfully displayed:
 - Calculated average.
 - Final grade.
 
-The successful execution demonstrated that the Python program could run in the LabEx Linux environment.
-
-This provided practical Linux testing and deployment preparation.
+This test demonstrated that a Python program displaying student information and calculating grades could be compiled and executed successfully in the LabEx Linux environment. It provided practical experience with Python execution and basic testing in a Linux terminal.
 
 ## 12. Screenshots
 
