@@ -42,7 +42,7 @@ The system allows users to manage student records through the main menu. The ava
 | Python 3 | Programming language used to develop the application |
 | Git | Tracking changes to the project |
 | GitHub | Storing and managing the project repository |
-| Linux Terminal (LabEx) | Running and testing a Python program in a Linux environment. |
+| Linux Terminal (LabEx) | It is used to test a Python program by matching the LabEx evidence. |
 | unittest | Testing the Python code |
 
 ## 5. Code Breakdown
