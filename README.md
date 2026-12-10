@@ -353,3 +353,10 @@ The screenshots below show the program's menu, its main operations, saving stude
 
 No open-source licence has been specified for this project.
 
+
+## 15. GitHub Repository
+
+The complete project, including the Python source code, unit tests and screenshots, is available on GitHub:
+
+[Student Grade Management System](https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System/blob/main/README.md)
+
