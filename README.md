@@ -88,6 +88,8 @@ This class also inherits from `Student` and has an additional attribute:
 
 Both subclasses use the common attributes and methods from the base `Student` class.
 
+The project also demonstrates polymorphism through the display_info() method. Both UndergraduateStudent and GraduateStudent override this method to display their specific information while using the common display functionality from the base Student class.
+
 ### 5.3 File Handling
 
 The program uses Python's built-in `json` module to save and retrieve student records. The JSON-formatted data is stored in a file named `students.txt`.
@@ -95,7 +97,7 @@ The program uses Python's built-in `json` module to save and retrieve student re
 Two main functions are used:
 
 - `save_students(students, filename=DATA_FILE)` – Converts student information and grades into JSON format and saves them to the specified file.
-- `read_students(filename)` – Reads the saved JSON data and recreates the appropriate student objects.
+- `read_students(filename=DATA_FILE)` – Reads the saved JSON data and recreates the appropriate student objects.
 
 The program uses `students.txt` as its default data file through the `DATA_FILE` variable.
 
@@ -135,11 +137,13 @@ The menu has eight options:
 
 Each option allows the user to perform a different operation. Student records can be saved using the save option.
 
+The application also automatically saves student records when the user selects the exit option.
+
 ## 6. Project Structure and File Descriptions
 
 The project contains the following main files:
 
-- `Student.py` – A Python file created and executed in the LabEx Linux simulator to demonstrate student information, grades and average calculations in a Linux terminal.
+- `Student.py` – Contains the main Python application, including the Student classes, subclasses, file-handling functions, student management functions and main menu.
 - `test_student.py` – Contains the nine unit tests used to check different parts of the program.
 - `students_demo.txt` – Contains example student records.
 - `requirements.txt` – Lists the external packages needed for the project. No additional packages are currently required.
@@ -181,7 +185,7 @@ After downloading the project, follow these steps to start the program.
 Open a terminal in the project directory and run:
 
 ```bash
-python student.py
+python Student.py
 ```
 
 For Linux environments, use:
