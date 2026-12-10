@@ -94,7 +94,7 @@ The program uses Python's built-in `json` module to save and retrieve student re
 Two main functions are used:
 
 - `save_students(students, filename=DATA_FILE)` – Converts student information and grades into JSON format and saves them to the specified file.
-- `read_students(filename=DATA_FILE)` – Reads the saved JSON data and recreates the appropriate student objects.
+- `read_students(filename)` – Reads the saved JSON data and recreates the appropriate student objects.
 
 The program uses `students.txt` as its default data file through the `DATA_FILE` variable.
 
@@ -132,7 +132,7 @@ The menu has eight options:
 
 Each option allows the user to perform a different operation. Student records can be saved using the save option.
 
-### 5.6 Testing
+## 6. Testing
 
 The test_student.py file contains nine unit tests written using Python's built-in unittest framework.
 
@@ -160,7 +160,7 @@ The repository contains the main application, its unit tests, supporting files a
 - `README.md` – Contains the project documentation, installation instructions, usage examples, testing information and Linux testing instructions.
 - `screenshots/` – Contains screenshots of the application features, saving records, unit test results and Linux terminal testing.
 
-**Generated data file:**
+**Generated Data File:**
 
 The `students.txt` file is the default data file used by the application. It stores student records in JSON format and can be automatically created when student records are saved. It is not necessarily included in the repository because it is generated during program execution.
 
