@@ -50,7 +50,7 @@ I used the following tools and technologies:
 
 ### 5.1 Student Class
 
-The `student.py` file contains the main student classes.
+The `Student.py` file contains the main student classes.
 
 **Student**
 
