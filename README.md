@@ -316,7 +316,7 @@ The screenshots below show the program's menu, its main operations, saving stude
 
 ### 12.1 Main Application Menu
 
-<img width="777" height="376" alt="main_menu png" src="https://github.com/user-attachments/assets/4fec843e-e04f-4d13-9159-c21a03928927" />
+<img width="777" height="376" alt="main_menu png" src="https://raw.githubusercontent.com/momedoahmed2020-cloud/Student_Grade_Management_System/refs/heads/main/screenshots/main_menu.png.png" />
 
 ### 12.2 Adding a Student
 
