@@ -42,7 +42,7 @@ The system allows users to manage student records through the main menu. The ava
 | Python 3 | Programming language used to develop the application |
 | Git | Tracking changes to the project |
 | GitHub | Storing and managing the project repository |
-| Linux Terminal (LabEx) | Running and testing the application in a Linux environment |
+| Linux Terminal (LabEx) | Running and testing a Python program in a Linux environment. |
 | unittest | Testing the Python code |
 
 ## 5. Code Breakdown
@@ -89,12 +89,14 @@ Both subclasses use the common attributes and methods from the base `Student` cl
 
 ### 5.3 File Handling
 
-The program uses Python's built-in `json` module to store student records and retrieve them when needed.
+The program uses Python's built-in `json` module to save and retrieve student records. The JSON-formatted data is stored in a file named `students.txt`.
 
 Two main functions are used:
 
-- `save_students(students, filename=DATA_FILE)` – Saves student information and grades to a file in JSON format.
-- `read_students(filename)` – Reads the saved JSON data and recreates the appropriate student objects.
+- `save_students(students, filename=DATA_FILE)` – Converts student information and grades into JSON format and saves them to the specified file.
+- `read_students(filename=DATA_FILE)` – Reads the saved JSON data and recreates the appropriate student objects.
+
+The program uses `students.txt` as its default data file through the `DATA_FILE` variable.
 
 If the requested file does not exist, the program returns an empty list instead of stopping with an error.
 
@@ -141,50 +143,26 @@ The tests cover:
 - Average calculation when a student has no grades.
 - Saving and reading student records.
 - Handling missing files.
-- Sorting students in ascending order using Grades_sort().
+- Sorting students in ascending order using grades_sort().
 - Handling students with equal averages.
 - Sorting an empty student list.
 - Sorting a list containing one student.
 
-## 6. Project Structure
-
 The repository contains the main application, its unit tests, supporting files and screenshots.
 
-```text
-Student_Grade_Management_System/
-│
-├── student.py
-├── test_student.py
-├── requirements.txt
-├── students_demo.txt
-├── hello.py
-├── Yosso.ipynb
-├── .gitignore
-├── README.md
-│
-└── screenshots/
-    ├── Add grades.png
-    ├── Add grades (2).png
-    ├── add_student.png
-    ├── calculate_average.png
-    ├── Display Students.png
-    ├── labex_linux.png
-    ├── main_menu.png
-    ├── save_students.png.png
-    ├── Save_Successful.png.png
-    ├── sort_students.png
-    └── unit_tests_passed.png
-```
-
-- `student.py` – The main application file. It contains the student classes, management functions and menu.
+- `student.py` – The main application file. It contains the student classes, file-handling functions, student management functions and main menu.
 - `test_student.py` – Contains the nine unit tests for the application.
+- `requirements.txt` – Lists external packages required by the project. The application currently uses Python's built-in modules, so no additional packages are required.
+- `students_demo.txt` – A sample data file included in the repository.
 - `hello.py` – A supporting Python file containing an earlier example of the Student class.
 - `Yosso.ipynb` – A Jupyter Notebook containing an earlier version of the Student class used for practice and development.
-- `students_demo.txt` – A sample data file included in the repository.
-- `requirements.txt` – Lists any external packages required by the project. The application currently uses Python's built-in modules, so no additional packages are needed.
+- `.gitignore` – Specifies files and folders that Git should ignore.
+- `README.md` – Contains the project documentation, installation instructions, usage examples, testing information and Linux testing instructions.
 - `screenshots/` – Contains screenshots of the application features, saving records, unit test results and Linux terminal testing.
 
-The `students.txt` file can be created when student records are saved.
+**Generated data file:**
+
+The `students.txt` file is the default data file used by the application. It stores student records in JSON format and can be automatically created when student records are saved. It is not necessarily included in the repository because it is generated during program execution.
 
 ## 7. Installation Instructions
 
