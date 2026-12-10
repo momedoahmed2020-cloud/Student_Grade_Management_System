@@ -89,26 +89,28 @@ Both subclasses use the common attributes and methods from the base `Student` cl
 
 ### 5.3 File Handling
 
-The program uses JSON to store student records and load them again when needed.
+The program uses Python's built-in `json` module to store student records and retrieve them when needed.
 
 Two main functions are used:
 
-- `save_students(students, filename=DATA_FILE)` – Saves student information and grades to a file.
-- `read_students(filename)` – Reads saved information and creates the appropriate student objects.
+- `save_students(students, filename=DATA_FILE)` – Saves student information and grades to a file in JSON format.
+- `read_students(filename)` – Reads the saved JSON data and recreates the appropriate student objects.
 
 If the requested file does not exist, the program returns an empty list instead of stopping with an error.
+
+This allows student records to be saved and retrieved between program executions.
 
 ### 5.4 Student Management Functions
 
 The application includes several functions to manage student records:
 
 - `find_student()` – Finds a student using their ID.
-- `add_student()` – Adds a new student.
-- `add_student_grades()` – Adds grades to an existing student.
+- `add_student()` – Adds a new student to the system.
+- `add_student_grades()` – Adds grades to an existing student's record.
 - `display_students()` – Displays all registered students.
 - `search_student()` – Searches for and displays a student's information.
-- `calculate_student_average()` – Calculates an individual student's average.
-- `Grades_sort(students)` – Sorts students by their average grades in ascending order.
+- `calculate_student_average()` – Calculates an individual student's average grade.
+- `grades_sort(students)` – Sorts students by their average grades in ascending order.
 - `sort_students()` – Displays students in sorted order.
 
 ### 5.5 Main Program and Menu
@@ -264,84 +266,89 @@ Select option 7 to save student information and grades.
 
 ## 10. Testing
 
-The project uses Python's built-in unittest module.
+The project uses Python's built-in `unittest` framework to test the main functions of the Student Grade Management System.
 
-To run the tests, enter:
-- python -m unittest -v test_student
-- For Linux environments, use:
-- python3 -m unittest -v test_student
-- The test suite contains nine unit tests covering:
-- Grade validation.
-- Average calculations.
-- File handling and missing files.
-- Sorting students in ascending order.
-- Handling equal averages.
-- Handling empty and single-student lists.
+### Running the Unit Tests
 
-All nine unit tests completed successfully, with no failures or errors during the local test run.
+To run the tests, open a terminal in the project directory and enter:
 
-## 11. Linux Terminal Testing and Deployment Preparation
-
-The application can be run and tested in a Linux terminal environment using the LabEx Linux simulator. For this project, deployment preparation means getting the project files into the Linux environment, checking that Python 3 is available and running the application and its tests. I used the LabEx simulator for these checks; I did not deploy the program to a physical Raspberry Pi.
-
-The steps below show how to open the project in LabEx and check that it runs.
-
-### Step 1: Open the Linux Environment
-
-- Open the LabEx Linux simulator.
-- Start the terminal.
-
-### Step 2: Check the Installed Tools
-
-Check that Python 3 and Git are available:
-
+**Windows:**
 ```bash
-python3 --version
-git --version
+python -m unittest -v test_student
 ```
 
-### Step 3: Get the Project Files
-
-Clone the GitHub repository:
-
-```bash
-git clone https://github.com/momedoahmed2020-cloud/Student_Grade_Management_System.git
-```
-
-### Step 4: Open the Project Directory
-
-```bash
-cd Student_Grade_Management_System
-```
-
-### Step 5: Run the Application
-
-```bash
-python3 student.py
-```
-
-The application menu should appear in the terminal.
-
-### Step 6: Run the Unit Tests
-
+**Linux:**
 ```bash
 python3 -m unittest -v test_student
 ```
 
-### Step 7: Check the Main Features
+### Test Coverage
 
-Check that the program can:
+The test suite contains nine unit tests covering:
 
-- Add undergraduate and graduate students.
-- Enter and validate grades.
-- Display student records.
-- Search for students.
-- Calculate average grades.
-- Sort students by their averages.
-- Save and retrieve student records.
-- Handle missing files.
+- Average calculation using valid grades.
+- Rejection of invalid grades outside the range of 0–100.
+- Average calculation when a student has no grades.
+- Saving and reading student records.
+- Handling missing files.
+- Sorting students in ascending order by average grade.
+- Handling students with equal averages.
+- Sorting an empty student list.
+- Sorting a list containing one student.
 
-After running the program, I checked its main operations in the LabEx Linux terminal.
+### Test Results
+
+All nine unit tests completed successfully during the local test run, with no failures or errors.
+
+The test results are included in the `screenshots/` folder as evidence of successful testing.
+
+## 11. Linux Terminal Testing and Deployment Preparation
+
+The project was tested in a Linux environment using the LabEx Linux simulator with Python 3.10.12.
+
+As part of the Linux testing process, I created and executed a Python file named `Student.py` to demonstrate that the student information and grade calculations could run successfully in a Linux terminal.
+
+The following steps were completed:
+
+### Step 1: Open the Linux Environment
+- Open the LabEx Linux simulator.
+- Start the terminal.
+
+### Step 2: Check the Python Version
+
+```bash
+python3 --version
+```
+
+### Step 3: Create the Python File
+
+```bash
+nano Student.py
+```
+
+### Step 4: Check Python Compilation
+
+```bash
+python3 -m py_compile Student.py
+```
+
+### Step 5: Run the Program
+
+```bash
+python3 Student.py
+```
+
+### Step 6: Verify the Output
+
+The program successfully displayed:
+- Student name and ID.
+- Student grades.
+- Calculated average.
+- Final grade.
+
+The successful execution demonstrated that the Python program could run in the LabEx Linux environment.
+
+This provided practical Linux testing and deployment preparation.
 
 ## 12. Screenshots
 
